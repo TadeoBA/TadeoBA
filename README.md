@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.png" alt="Tadeo Bayona — Legal Data Science" width="100%"/>
+  <img src="Banner github.jpeg" alt="Tadeo Bayona — Legal Data Science" width="100%"/>
 
   <h1>Tadeo Bayona Araque</h1>
   <h3>Legal Data Science · Legal Engineering · Privacy in Legal Texts</h3>
