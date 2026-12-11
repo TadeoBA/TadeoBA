@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="Banner github.jpeg" alt="Tadeo Bayona — Legal Data Science" width="100%"/>
+  <img src="Banner%20github.jpeg" alt="Tadeo Bayona Araque — Legal Data Science" width="100%"/>
 
-    <h3>Legal Data Science · Legal Engineering · Privacy in Legal Texts</h3>
+  <h3>Legal Data Science · Legal Engineering · Privacy in Legal Texts</h3>
 
   <p>Lawyer specialized in data protection, working on one question:<br/>
   <strong>how identifiable are people in court rulings that are published as anonymized, and how can we measure and reduce that risk?</strong></p>
@@ -34,10 +34,30 @@ Courts publish their rulings so citizens can know their rights, but rulings desc
 
 ### Tech stack
 
-| Legal NLP | Data science | Tools |
-|---|---|---|
-| Python · spaCy (NER) · Regex | pandas · SQL · Power BI | Git / GitHub · VS Code |
-| PII detection · annotation guidelines | Evaluation metrics (P/R/F1) · bootstrap CIs | AI agents & RAG (LAB10 Builders track) |
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,anaconda,vscode,git,github&theme=dark" alt="Python, Anaconda, VS Code, Git, GitHub"/>
+  </a>
+</p>
+
+**Legal NLP**<br/>
+<img src="https://img.shields.io/badge/spaCy-NER-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy"/>
+<img src="https://img.shields.io/badge/Regex-Rule--based_PII_detection-14213D?style=for-the-badge" alt="Regex"/>
+<img src="https://img.shields.io/badge/Annotation-Guidelines-14213D?style=for-the-badge" alt="Annotation guidelines"/>
+
+**Data science**<br/>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/matplotlib-11557C?style=for-the-badge" alt="matplotlib"/>
+<img src="https://img.shields.io/badge/SQL-257DE0?style=for-the-badge" alt="SQL"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Evaluation-P%2FR%2FF1_·_bootstrap_CIs-257DE0?style=for-the-badge" alt="Evaluation metrics"/>
+
+**Privacy & compliance**<br/>
+<img src="https://img.shields.io/badge/Law_1581-Data_protection-F47230?style=for-the-badge" alt="Law 1581"/>
+<img src="https://img.shields.io/badge/Re--identification_risk-F47230?style=for-the-badge" alt="Re-identification risk"/>
+<img src="https://img.shields.io/badge/Pseudonymization-F47230?style=for-the-badge" alt="Pseudonymization"/>
+
+**Training:** AI agents & RAG (LAB10 Builders Code Track) · Data Analytics (TripleTen)
 
 ---
 
