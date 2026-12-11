@@ -1,8 +1,7 @@
 <div align="center">
   <img src="Banner github.jpeg" alt="Tadeo Bayona — Legal Data Science" width="100%"/>
 
-  <h1>Tadeo Bayona Araque</h1>
-  <h3>Legal Data Science · Legal Engineering · Privacy in Legal Texts</h3>
+    <h3>Legal Data Science · Legal Engineering · Privacy in Legal Texts</h3>
 
   <p>Lawyer specialized in data protection, working on one question:<br/>
   <strong>how identifiable are people in court rulings that are published as anonymized, and how can we measure and reduce that risk?</strong></p>
